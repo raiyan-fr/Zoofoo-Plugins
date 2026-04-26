@@ -41,6 +41,7 @@ A WooCommerce plugin for fitness-focused food ordering — macro tracking, size-
 
 ## Setup
 
+1. **Download** the Zoofoo-plugin.zip
 1. **Activate** the plugin via WP Admin → Plugins.
 2. **Configure** order types under **Food Settings** in the sidebar.
 3. **Edit any product** → fill in macros and size prices under the *Zoofoo Performance Data* section → Publish.
